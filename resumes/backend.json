@@ -22,7 +22,7 @@
     }
   },
   "summary": {
-    "text": "Backend engineer building Go and TypeScript systems for healthcare and logistics at Even Healthcare and Zomato. Strong in data structures, algorithms, distributed systems, workflow engines, PostgreSQL, gRPC, and GCP/AWS."
+    "text": "Backend engineer building Go and TypeScript systems for healthcare and logistics at Even Healthcare and Zomato. Codeforces Expert; strong in distributed systems, workflow engines, PostgreSQL, gRPC, Kafka, and GCP/AWS."
   },
   "highlights": [
     {
@@ -182,9 +182,9 @@
       "description": "Organized 15+ tech events and mentored 50+ juniors • 2022-24"
     }
   ],
-  "keywords": "Go, TypeScript, JavaScript, Node.js, NestJS, Express, AWS, GCP, Terraform, PostgreSQL, MySQL, Redis, Kafka, gRPC, ConnectRPC, Protobuf, GraphQL, Docker, Kubernetes, Bazel, Strapi, Distributed Systems, Microservices, Multi-tenancy, Row-Level Security, Observability, CI/CD, Backend Engineering",
+  "keywords": "Go, TypeScript, JavaScript, Node.js, NestJS, Express, AWS, GCP, Terraform, PostgreSQL, MySQL, Redis, Kafka, gRPC, ConnectRPC, Protobuf, GraphQL, Docker, Kubernetes, Bazel, Strapi, Data Structures, Algorithms, System Design, Codeforces Expert, Distributed Systems, Microservices, Multi-tenancy, Row-Level Security, Observability, CI/CD, Backend Engineering",
   "footer": {
     "copyright": "© 2026 Chakradhar Reddy Devireddy",
-    "lastUpdated": "Nov 2026"
+    "lastUpdated": "Dec 2026"
   }
 }
